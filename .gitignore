@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Tooling caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 凭证与运行时数据：绝对不要提交
+cookies/
+*[cC]ookies*.json
+fbstate*.json
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+seen.db*
+
+# 入站/出站媒体缓存
+media/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

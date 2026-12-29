@@ -1,0 +1,4 @@
+fbchat-muqit>=1.2.2
+PySocks>=1.7.1
+aiosqlite>=0.22.1
+brotli>=1.2.0

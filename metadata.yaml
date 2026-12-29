@@ -1,0 +1,20 @@
+name: astrbot_plugin_messenger
+display_name: Facebook Messenger 适配器
+short_desc: 把 Facebook Messenger 个人账号的群聊/私聊接入 AstrBot 渠道
+desc: |
+  基于 fbchat-muqit 的非官方 Facebook Messenger 平台适配器插件。
+  在 AstrBot 的「消息平台」里新增 Facebook Messenger 平台，填好 cookies 即可收发群聊与私聊：
+  支持文字、图片、动图、贴纸、视频、语音、文件；支持 HTTP/SOCKS5 代理（含 MQTT 隧道）、
+  断线退避重连、SQLite 持久化去重、断线期间回复排队补发与出站限速。
+version: "1.0.0"
+author: wsnzg
+category: platform_adapter
+tags:
+  - messenger
+  - facebook
+  - 平台适配器
+  - 渠道
+  - 消息同步
+astrbot_version: ">=4.30.0"
+# 推送到 GitHub 后取消注释并改成实际仓库地址（插件市场收录需要）
+# repo: https://github.com/wsnzg/astrbot_plugin_messenger
