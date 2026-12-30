@@ -7,7 +7,7 @@ desc: |
   支持文字、图片、动图、贴纸、视频、语音、文件；支持 HTTP/SOCKS5 代理（含 MQTT 隧道）、
   断线退避重连、SQLite 持久化去重、断线期间回复排队补发与出站限速。
 version: "1.0.0"
-author: wsnzg
+author: zgteam233
 category: platform_adapter
 tags:
   - messenger
@@ -17,4 +17,4 @@ tags:
   - 消息同步
 astrbot_version: ">=4.30.0"
 # 推送到 GitHub 后取消注释并改成实际仓库地址（插件市场收录需要）
-# repo: https://github.com/wsnzg/astrbot_plugin_messenger
+repo: https://github.com/zgteam233/astrbot_plugin_messenger
