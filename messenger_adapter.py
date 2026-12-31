@@ -125,6 +125,7 @@ def _is_mqtt_connected(client: Client) -> bool:
     PLATFORM_NAME,
     "Facebook Messenger 个人账号适配器（fbchat-muqit）",
     adapter_display_name="Facebook Messenger",
+    logo_path="logo.png",
     default_config_tmpl={
         "cookies_file": "messenger/cookies.json",
         "thread_ids": "",
